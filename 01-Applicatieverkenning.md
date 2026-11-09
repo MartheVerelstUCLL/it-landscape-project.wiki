@@ -91,9 +91,9 @@ flask run
 
 
 - Ik moest nog een nieuwe versie van pip installeren met python.exe -m pip install --upgrade pip
-- Na installaties krijg ik dit beeld wanneer ik ga naar http://127.0.0.1:5000 <img width="1907" height="972" alt="image" src="https://github.com/user-attachments/assets/507f798d-eb32-4d0c-94de-7ea889a28151" />
+- Na installaties krijg ik dit beeld wanneer ik ga naar http://127.0.0.1:5000 <img alt="image" src="https://github.com/user-attachments/assets/507f798d-eb32-4d0c-94de-7ea889a28151" />
 - Het wachtwoord is onbekend ('Vraag maar aan Wim')
-- Ik heb gevonden dat het wachtwoord Password123 is en ingelogd met alice.admin@novadesk.local !<img width="1909" height="976" alt="image" src="https://github.com/user-attachments/assets/e3b91c98-2bae-4ee7-ace8-3c96db6c2f14" />
+- Ik heb gevonden dat het wachtwoord Password123 is en ingelogd met alice.admin@novadesk.local !<img alt="image" src="https://github.com/user-attachments/assets/e3b91c98-2bae-4ee7-ace8-3c96db6c2f14" />
 
 ## Omgevingsvariabelen
 - De omgevingsvariabelen zijn te vinden in `.env.example`: FLASK_APP=run.py
@@ -107,7 +107,7 @@ DATABASE_URL=sqlite:///novadesk.db
 - De requests zelf zijn geordend volgens ID, het is redelijk onoverzichtelijk
 - Het formulier om een nieuw request te maken ziet er op het eerste gezicht helder uit 
 - Ik zie de users maar kan ze niet bewerken
-- Health geeft enkel een JSON <img width="688" height="233" alt="image" src="https://github.com/user-attachments/assets/7be9987a-6c93-4638-be25-b7a867737b78" />
+- Health geeft enkel een JSON <img alt="image" src="https://github.com/user-attachments/assets/7be9987a-6c93-4638-be25-b7a867737b78" />
 
 
 # AI
