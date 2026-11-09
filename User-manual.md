@@ -6,8 +6,8 @@ NovaDesk is een intern ticketsysteem. Het helpt medewerkers en support om klanta
 
 ## Hoe meld je je aan?
 Om NovaDesk te kunnen gebruiken, heb je een account nodig.
-1. Ga naar NovaDesk. Je ziet eerst een loginscherm. <img width="1907" height="972" alt="image" src="https://github.com/user-attachments/assets/6a419c6e-d6de-4eb2-ba52-efc3c10ea27f" />
-2. Meld je aan met je e-mailadres en bijbehorend wachtwoord <img width="1718" height="914" alt="image" src="https://github.com/user-attachments/assets/260895a0-f2f9-41c0-ab56-6d770178117f" />
+1. Ga naar NovaDesk. Je ziet eerst een loginscherm. <img alt="image" src="https://github.com/user-attachments/assets/6a419c6e-d6de-4eb2-ba52-efc3c10ea27f" />
+2. Meld je aan met je e-mailadres en bijbehorend wachtwoord <img alt="image" src="https://github.com/user-attachments/assets/260895a0-f2f9-41c0-ab56-6d770178117f" />
 3. Klik op 'Login'.
 4. Proficiat! Je bent aangemeld.
 
@@ -22,20 +22,20 @@ Afhankelijk van je functie krijg je een bepaalde rol toegewezen.
 | Viewer | Kan aanvragen en details bekijken, maar geen wijzigingen aanbrengen. |
 
 ## Hoe bekijk ik een aanvraag? 
-- Zodra je ingelogd bent, kom je bij het Dashboard. Dit is de overzichtspagina.<img width="1904" height="982" alt="image" src="https://github.com/user-attachments/assets/08b9ea0e-2205-411b-9bc0-4f0462ec0dc5" />
+- Zodra je ingelogd bent, kom je bij het Dashboard. Dit is de overzichtspagina.<img alt="image" src="https://github.com/user-attachments/assets/08b9ea0e-2205-411b-9bc0-4f0462ec0dc5" />
 Je ziet hier in één oogopslag hoeveel requests er zijn, hoeveel er openstaan en hoeveel er dringend zijn. Open requests zijn enkel de requests in status 'new' en 'in progress'. 
 - Onderaan de pagina zie je recente aanvragen. Je kan hierop klikken om een van de meest recente issues in detail te bekijken.
 - Via 'Requests' rechtsboven kom je bij een lijst van alle requests. 
 
 
 ## Hoe maak ik een nieuwe aanvraag?
-1. Klik op 'New request' rechtsboven in de balk of op de overzichtspagina <img width="1882" height="937" alt="image" src="https://github.com/user-attachments/assets/6bb59670-76e9-49b0-8451-c09858c7ee7f" />
-2. Vul je formulier in. Zorg ervoor dat je zeker een titel en categorie hebt aangeduid, maar bij voorkeur vul je alle velden behalve 'assigned to' in. !<img width="1849" height="935" alt="image" src="https://github.com/user-attachments/assets/0c83f0a5-8927-488e-875d-45e27d04ee9d" />
-3. Klik onderaan op 'Save request'. Proficiat, je request is aangemaakt! <img width="1170" height="918" alt="image" src="https://github.com/user-attachments/assets/e17c2478-f2ab-46e2-943f-033732c07efa" />
+1. Klik op 'New request' rechtsboven in de balk of op de overzichtspagina <img alt="image" src="https://github.com/user-attachments/assets/6bb59670-76e9-49b0-8451-c09858c7ee7f" />
+2. Vul je formulier in. Zorg ervoor dat je zeker een titel en categorie hebt aangeduid, maar bij voorkeur vul je alle velden behalve 'assigned to' in. !<img alt="image" src="https://github.com/user-attachments/assets/0c83f0a5-8927-488e-875d-45e27d04ee9d" />
+3. Klik onderaan op 'Save request'. Proficiat, je request is aangemaakt! <img  alt="image" src="https://github.com/user-attachments/assets/e17c2478-f2ab-46e2-943f-033732c07efa" />
 
 ## Hoe zoek ik aanvragen?
 1. Ga naar de overzichtspagina ('Requests' rechtsboven in je balk)
-2. Tik je gewenste zoekterm in en druk op enter of klik op 'Search'. **Opgelet** Je kan momenteel enkel zoeken op titel en de zoekfunctie is hoofdlettergevoelig. <img width="1892" height="935" alt="image" src="https://github.com/user-attachments/assets/9edcc8d0-42fa-407c-97f1-4be6665bb639" /> <img width="1899" height="468" alt="image" src="https://github.com/user-attachments/assets/0220b851-626b-484d-a94a-a9ac0d4705c2" />
+2. Tik je gewenste zoekterm in en druk op enter of klik op 'Search'. **Opgelet** Je kan momenteel enkel zoeken op titel en de zoekfunctie is hoofdlettergevoelig. <img alt="image" src="https://github.com/user-attachments/assets/9edcc8d0-42fa-407c-97f1-4be6665bb639" /> <img alt="image" src="https://github.com/user-attachments/assets/0220b851-626b-484d-a94a-a9ac0d4705c2" />
 
 ## Hoe interpreteer ik statussen en prioriteiten?
 ### Statussen 
@@ -70,7 +70,7 @@ Je ziet hier in één oogopslag hoeveel requests er zijn, hoeveel er openstaan e
 Loop je tegen hardnekkige problemen aan of ben je je wachtwoord kwijt? Neem dan contact op met de interne IT-helpdesk via support@NovaDesk.local. 
 
 ## Belangrijkste schermen 
-- Login: <img width="1881" height="720" alt="image" src="https://github.com/user-attachments/assets/0484a8fb-9e1a-411c-bd09-39692aad2a6e" />
-- Dashboard: <img width="1885" height="937" alt="image" src="https://github.com/user-attachments/assets/f5a07bd3-5d78-4d97-af0e-cea8b8ca1acd" />
-- Requests: <img width="1890" height="940" alt="image" src="https://github.com/user-attachments/assets/1e57bf7f-d651-40ad-bda5-faaf61012651" />
-- Nieuw request: <img width="1889" height="919" alt="image" src="https://github.com/user-attachments/assets/9e2ee1c9-1ac6-4f08-8330-255b62a53720" />
+- Login: <img alt="image" src="https://github.com/user-attachments/assets/0484a8fb-9e1a-411c-bd09-39692aad2a6e" />
+- Dashboard: <img alt="image" src="https://github.com/user-attachments/assets/f5a07bd3-5d78-4d97-af0e-cea8b8ca1acd" />
+- Requests: <img alt="image" src="https://github.com/user-attachments/assets/1e57bf7f-d651-40ad-bda5-faaf61012651" />
+- Nieuw request: <img alt="image" src="https://github.com/user-attachments/assets/9e2ee1c9-1ac6-4f08-8330-255b62a53720" />
