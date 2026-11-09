@@ -124,7 +124,7 @@ Rechtenprobleem
 ### effectief gedrag
 - Edit is klikbaar maar geeft een foutmelding 
 ### bewijsstukken
-- Uploading K-004 Viewer.mp4…
+- https://github.com/user-attachments/assets/3901a4f3-c3bc-4069-8378-8e8a2e41e0f4
 ### reproduceerbaarheid
 - Altijd wanneer ingelogd als viewer: klik op 'Edit' bij een request
 ### impact
