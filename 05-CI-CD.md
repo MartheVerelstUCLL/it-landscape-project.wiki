@@ -14,8 +14,8 @@ Ik heb de optionele cosign-ondertekening en geplande builds weggelaten: die zijn
 Validatie: alle 15 tests slagen met python -m pytest tests/. Die gerichte opdracht is nodig omdat er ook een geneste, dubbele tests-map in de projectroot staat; een algemene pytest-run veroorzaakt daardoor importconflicten. Het YAML-bestand heeft geen gemelde fouten. De GHCR-publicatie zelf moet nog door GitHub Actions worden uitgevoerd; zorg dat de workflow op de juiste repository en branch staat."
 Ik heb meteen ook de geneste map verwijderd, die hoorde daar niet te staan. 
 
-- Ik heb nu wel een pipeline maar wil toch ook eens kijken of ik dat in GitHub zelf gedaan krijg. Ik open dus de twee templates opnieuw <img width="1918" height="982" alt="image" src="https://github.com/user-attachments/assets/54c1c840-be7c-46d2-b33b-3221ce8c4bef" />) en <img width="1913" height="979" alt="image" src="https://github.com/user-attachments/assets/18931e3e-2479-4a77-8423-5244826bca7a" />.
-- Ik zet de twee naast elkaar <img width="1901" height="978" alt="image" src="https://github.com/user-attachments/assets/c273b67d-0f50-443b-a1e6-55660ec80e7e" /> zodat ik ze kan vergelijken en samenvoegen. Copy-paste werkt tot een bepaald punt: <img width="1893" height="978" alt="image" src="https://github.com/user-attachments/assets/b158adc6-8d1f-4904-ad1f-7cdb2872eeed" />
+- Ik heb nu wel een pipeline maar wil toch ook eens kijken of ik dat in GitHub zelf gedaan krijg. Ik open dus de twee templates opnieuw <imgalt="image" src="https://github.com/user-attachments/assets/54c1c840-be7c-46d2-b33b-3221ce8c4bef" />) en <img alt="image" src="https://github.com/user-attachments/assets/18931e3e-2479-4a77-8423-5244826bca7a" />.
+- Ik zet de twee naast elkaar <img alt="image" src="https://github.com/user-attachments/assets/c273b67d-0f50-443b-a1e6-55660ec80e7e" /> zodat ik ze kan vergelijken en samenvoegen. Copy-paste werkt tot een bepaald punt: <img alt="image" src="https://github.com/user-attachments/assets/b158adc6-8d1f-4904-ad1f-7cdb2872eeed" />
 - Ik ga toch maar eens kijken wat Copilot ervan gemaakt heeft en zie dat dit er veel simpeler uitziet: 
 name: CI and Docker publish
 
@@ -90,7 +90,7 @@ jobs:
     - ik zorg ervoor dat de juiste dependencies geïnstalleerd worden
     - de 'Lint with flake8' staat niet bij Copilot, dus ik zoek op wat dit juist is en vind GitHub documentatie: https://github.com/marketplace/actions/python-flake8-lint. Ik denk dat dat in mijn project niet gebruikt wordt en haal het eruit.
     - ik zet het juiste command voor pytest in de template 
-    - ik kom nu aan de regel met de foutmelding, dus ik google wat die betekent en ik vind deze comment op Stack overflow <img width="928" height="783" alt="image" src="https://github.com/user-attachments/assets/f3c5142a-7f50-4bed-9111-d6311a1e90cf" />https://stackoverflow.com/questions/75261412/yaml-implicit-keys-need-to-be-on-a-single-line-implicit-map-keys-need-to-be-fol
+    - ik kom nu aan de regel met de foutmelding, dus ik google wat die betekent en ik vind deze comment op Stack overflow <img alt="image" src="https://github.com/user-attachments/assets/f3c5142a-7f50-4bed-9111-d6311a1e90cf" />https://stackoverflow.com/questions/75261412/yaml-implicit-keys-need-to-be-on-a-single-line-implicit-map-keys-need-to-be-fol
     - ik zie dat de indentatie niet overal hetzelfde is en pas dat aan. Na een aantal keer op backspace te duwen voor de juiste regels, is de error opgelost 
     - ik verwijder ook het signen van de container, aangezien dat iets is wat we niet gezien hebben tot nu toe 
     - ik pas de commentaartekst bovenaan aan en kom nu hierbij:
@@ -175,18 +175,18 @@ jobs:
          cache-to: type=gha,mode=max
 
 
-- ik wil natuurlijk liefst mijn versie gebruiken, dus verwijder ik het bestand dat Copilot voor mij gemaakt had en maak ik het aan via GitHub <img width="1912" height="957" alt="image" src="https://github.com/user-attachments/assets/634dab50-9f66-4122-b9e3-0a4cd7baee2b" />
+- ik wil natuurlijk liefst mijn versie gebruiken, dus verwijder ik het bestand dat Copilot voor mij gemaakt had en maak ik het aan via GitHub <img  alt="image" src="https://github.com/user-attachments/assets/634dab50-9f66-4122-b9e3-0a4cd7baee2b" />
 - ik commit via GitHub en gebruik pull om de workflow in VS Code te krijgen 
 - nu zou een push naar main de workflow moeten triggeren, dus ik ga dit document pushen naar GitHub. 
-- er is iets niet goed gegaan: <img width="1910" height="631" alt="image" src="https://github.com/user-attachments/assets/5341067b-1907-47f4-a46f-bf5939b52229" /> <img width="1497" height="918" alt="image" src="https://github.com/user-attachments/assets/b9e0ac90-5b27-4c2f-ac39-a1b260bc76e6" />
+- er is iets niet goed gegaan: <img alt="image" src="https://github.com/user-attachments/assets/5341067b-1907-47f4-a46f-bf5939b52229" /> <img alt="image" src="https://github.com/user-attachments/assets/b9e0ac90-5b27-4c2f-ac39-a1b260bc76e6" />
 - ik denk dat ik het kan oplossen door /workflows en de inhoud te verplaatsen naar de map van de applicatie, dus dat ga ik proberen. Ik stage mijn changes en commit opnieuw. 
 - er gebeurt nu niets. Ik ga opnieuw proberen met de workflow in de originele map en de verwijzing naar de path van requirements.txt
-- de build faalt opnieuw <img width="1522" height="769" alt="image" src="https://github.com/user-attachments/assets/c903479c-4fd2-4b96-a926-6517a8629112" />
+- de build faalt opnieuw <img alt="image" src="https://github.com/user-attachments/assets/c903479c-4fd2-4b96-a926-6517a8629112" />
 - ik krijg dezelfde foutmelding, dus verplaats ik requirements.txt naar de hoofdmap van mijn project (it-landscape-project)
-- ik krijg een nieuwe foutmelding en ben dus al verder geraakt <img width="1527" height="780" alt="image" src="https://github.com/user-attachments/assets/08950a76-a33f-46a7-b679-447a9c1154ab" /> <img width="1520" height="934" alt="image" src="https://github.com/user-attachments/assets/5cbdf673-a897-4966-aef5-902a1d421d97" />
+- ik krijg een nieuwe foutmelding en ben dus al verder geraakt <img alt="image" src="https://github.com/user-attachments/assets/08950a76-a33f-46a7-b679-447a9c1154ab" /> <img alt="image" src="https://github.com/user-attachments/assets/5cbdf673-a897-4966-aef5-902a1d421d97" />
 - ik heb hulp gevraagd aan Copilot omdat ik er zelf niet uit geraak. Die geeft aan dat ik moet verwijzen naar de juiste submap. Op hoop van zegen. 
 - Het is gelukt! 
 
 https://github.com/user-attachments/assets/258daf2b-a4ba-4804-abe7-7e2f204c8de6
 
-<img width="1885" height="909" alt="image" src="https://github.com/user-attachments/assets/4214be88-fc31-40b4-a88c-b9e97ce840fe" />
+<img alt="image" src="https://github.com/user-attachments/assets/4214be88-fc31-40b4-a88c-b9e97ce840fe" />
